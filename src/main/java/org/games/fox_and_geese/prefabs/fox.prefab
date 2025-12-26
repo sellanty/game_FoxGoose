@@ -1,0 +1,10 @@
+fox_prefab
+img/fox.png
+100,100
+100,100
+0
+1
+False
+True
+Function^,^update^;^function^,^True^;^org.games.fox_and_geese.src.figure.FoxController
+None

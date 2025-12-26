@@ -1,0 +1,10 @@
+restart_button
+None
+100,50
+200,50
+0
+1
+False
+True
+Function^,^update^;^function^,^True^;^GDK.engine.samples.Button$Text^,^string=text^;^int=sizef^;^string=colorf^,^Новая игра^;^24^;^#000000
+None
